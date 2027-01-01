@@ -1,0 +1,5 @@
+{
+  "name": "Ultimate Mortal Kombat Trilogy 2026",
+  "description": "Web rewrite of the Ultimate Mortal Kombat Trilogy 2026 Android companion/frontend (iq.alawi.trilogy) with bilingual Arabic/English menus, searchable fighter move guide, save slot manager, fight modifiers, and editable touch/gamepad controls.",
+  "requestFramePermissions": []
+}
